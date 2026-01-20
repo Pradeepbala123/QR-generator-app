@@ -1,0 +1,74 @@
+.appContainer{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+.qr-img{
+    
+    padding: 5px ;
+    margin: 5px;
+    box-shadow: 0 0 10px black;
+}
+.input-label{
+    display: block;
+   margin: 5px;
+   color: #3498db;
+   font-size: 18px;
+   font-weight: bold;
+
+}
+.text{
+    width: 100%;
+    border: 2px solid #3498db;
+    padding: 5px;
+    font-size: 12px;
+
+}
+.size{
+    width: 100%;
+    border: 2px solid #3498db;
+    padding: 5px;
+    font-size: 12px;
+    margin-bottom:15px;
+    
+
+}
+.genbtn{
+    padding: 9px 20px;
+    color: rgb(255, 255, 255);
+background-color: #3498db;
+gap: 15px;
+cursor: pointer;
+transition: 0.3s;
+    border-radius: 10px;
+
+    border: none;
+
+}
+.downloadbtn{
+    padding: 9px 20px;
+background-color: rgb(19, 255, 82);
+    color: rgb(253, 253, 255);
+gap: 15px;
+    cursor: pointer;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: none;
+}
+.genbtn-disabled{
+    background-color: darkgray;
+    cursor: not-allowed;
+}
+.downloadbtn:hover{
+    background-color: darkgreen;
+}.genbtn:hover{
+    background-color:#180de9;
+}
+p{
+    color: #3498db;
+    font-size: 18px;
+    font-weight: bold;
+}
